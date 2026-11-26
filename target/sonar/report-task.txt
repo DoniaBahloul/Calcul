@@ -1,0 +1,6 @@
+projectKey=Calcul
+serverUrl=http://localhost:9000
+serverVersion=10.5.1.90531
+dashboardUrl=http://localhost:9000/dashboard?id=Calcul
+ceTaskId=cc5ce1e8-b3a6-4aa3-88c9-184fb557a199
+ceTaskUrl=http://localhost:9000/api/ce/task?id=cc5ce1e8-b3a6-4aa3-88c9-184fb557a199
