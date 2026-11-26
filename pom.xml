@@ -111,6 +111,20 @@
         <artifactId>sonar-maven-plugin</artifactId>
         <version>5.2.0.4988</version>
       </plugin>
+
+      <!-- AJOUT TP4 : jar exécutable avec la classe main -->
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-jar-plugin</artifactId>
+        <version>3.3.0</version>
+        <configuration>
+          <archive>
+            <manifest>
+              <mainClass>tn.enis.calcul.MainCalcul</mainClass>
+            </manifest>
+          </archive>
+        </configuration>
+      </plugin>
     </plugins>
   </build>
 </project>
